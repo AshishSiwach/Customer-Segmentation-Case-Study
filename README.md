@@ -57,10 +57,12 @@ By analyzing attributes such as "Constant Communication," "Wellness," and demogr
 --------------------------------------------------------------------------------
 
 ## 🚀 Strategic Recommendations
-Based on the GE Matrix and SWOT Analysis, the following roadmap is proposed:
+Based on the GE Matrix and Competitor's SWOT Analysis, the following roadmap is proposed:
 
 <img width="1552" height="870" alt="image" src="https://github.com/user-attachments/assets/0ad54c52-834b-4ed1-b959-4466f64d4fa8" />
+
 <img width="1554" height="614" alt="image" src="https://github.com/user-attachments/assets/f5d59b02-c943-4c51-ac70-9be2a3b529ab" />
+
 <img width="1557" height="606" alt="image" src="https://github.com/user-attachments/assets/3aff1072-4fbd-44ca-9452-51abf1e07a3f" />
 
 
